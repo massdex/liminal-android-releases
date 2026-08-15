@@ -11,9 +11,11 @@ Liminal combines four focused display utilities:
 
 ## Install
 
-Download the APK attached to the [latest release](https://github.com/yuval-mass/liminal-android-releases/releases/latest). Android may ask you to allow installation from the app that opened the APK.
+Download the APK attached to the [latest release](https://github.com/massdex/liminal-android-releases/releases/latest). Android may ask you to allow installation from the app that opened the APK.
 
 Version 1.13.0 and newer can check this feed from **Liminal > Home > App updates**. Liminal verifies the release checksum, package name, version code, and signing certificate before handing an update to Android's system installer.
+
+The GitHub account was renamed from `yuval-mass` to `massdex` in August 2026. GitHub's verified repository redirects keep older Liminal versions connected to this same release history; current builds use the canonical `massdex` address directly.
 
 ## Integrity and privacy
 
