@@ -4,27 +4,23 @@ This is the official binary-only release feed for Liminal Suite for Android. App
 
 Liminal combines four focused display utilities: Veil, Gaze, Ember, and Dusk.
 
-## Two Android identities
+## Current Android identity
 
-Liminal 2 adopts the permanent `io.massdex.liminal` package and a new product-specific signing identity. Android treats that as a separate app, so it installs beside the legacy `app.veil.standby` package.
+Liminal 2 uses the permanent `io.massdex.liminal` package and its product-specific signing identity.
 
-- **Legacy migration bridge:** [v1.15.18](https://github.com/massdex/liminal-android-releases/releases/tag/v1.15.18), asset family `Liminal-Android-v1…apk`, certificate SHA-256 `918c80a2cc5ed5ab7d4aeffca51d5d28256beecef7dcf73df997f50af47fbf73`.
-- **Current manual installation:** [v2.0.1](https://github.com/massdex/liminal-android-releases/releases/tag/v2.0.1), asset family `Liminal-Suite-v2…apk`, package `io.massdex.liminal`, certificate SHA-256 `c393699e139d42891b307cb46e71b72ef532f4a0c53b3a561c8bdfc3490b4d9d`.
+- **Current release:** [v2.0.2](https://github.com/massdex/liminal-android-releases/releases/tag/v2.0.2), asset family `Liminal-Suite-v2…apk`, package `io.massdex.liminal`, certificate SHA-256 `c393699e139d42891b307cb46e71b72ef532f4a0c53b3a561c8bdfc3490b4d9d`.
+- **Historical transition bridge:** [v1.15.18](https://github.com/massdex/liminal-android-releases/releases/tag/v1.15.18), legacy package `app.veil.standby`, certificate SHA-256 `918c80a2cc5ed5ab7d4aeffca51d5d28256beecef7dcf73df997f50af47fbf73`.
 
-GitHub's single `latest` pointer intentionally remains on v1.15.18 so legacy installations are guided to the settings-export bridge rather than offered a different package. Liminal 2 scans the stable release list for the newest v2-family APK and verifies its package, version, digest, and v2 signer.
+GitHub's `latest` pointer follows the current Liminal 2 release. Liminal 2 also scans the stable release list for the newest v2-family APK and verifies its canonical repository path, package, version, digest, and v2 signer before Android is asked to install it.
 
-## Migrate safely
+## Install and update
 
-1. Update the legacy app to v1.15.18.
-2. Use **Home > Settings transfer > Export settings**.
-3. Install v2.0.1 side by side and import that file.
-4. Re-enable Android-controlled permissions, Accessibility, battery/launch management, exact alarms, Quick Settings tiles, and widgets.
-5. Verify all four utilities before optionally removing the legacy app.
+Install the current v2 APK manually once, or use the in-app updater from an existing Liminal 2 installation. Android always requires final installation confirmation.
 
-The migration archive carries selected preferences, schedules, appearance choices, and completed local history. It does not transfer active overlays, wake locks, temporary unlocks, updater downloads, or Android permission grants.
+The one-time transition from the historical package is complete, and the temporary Settings Transfer interface no longer ships in the current app. Historical v1.15.18, v2.0.0, and v2.0.1 releases remain intact for provenance and recovery.
 
 ## Integrity and privacy
 
-Each v2 release contains the signed APK, a `.sha256` checksum, and a JSON release manifest. Android always requires final user confirmation before installation. This repository never contains app source, private keys, credentials, analytics, or user data.
+Each v2 release contains the signed APK, a `.sha256` checksum, and a JSON release manifest. This repository never contains app source, private keys, credentials, analytics, or user data.
 
 Historical release notes before retained source history were reconstructed from signed APKs and the development record.
