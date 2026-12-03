@@ -1,0 +1,5 @@
+*.apk binary
+*.sha256 -text
+*-release.json -text
+*.md text eol=lf
+RELEASES.json text eol=lf
