@@ -1,0 +1,43 @@
+{
+  "schema": 1,
+  "product": "Liminal Suite for Android",
+  "archiveStartsAt": "2.0.3",
+  "earlierReleases": "https://github.com/massdex/liminal-android-releases/releases",
+  "releases": [
+    {
+      "version": "2.0.3",
+      "versionCode": 53,
+      "folder": "2.0.3/",
+      "date": "2026-12-03",
+      "releaseUrl": "https://github.com/massdex/liminal-android-releases/releases/tag/v2.0.3",
+      "sourceTag": "v2.0.3",
+      "sourceCommit": "8e60589b725977b70ca39d0f9cb0e3b4e52665c1",
+      "artifacts": [
+        {
+          "file": "Liminal-Suite-v2.0.3.apk",
+          "size": 311553,
+          "sha256": "7cb38d50d106f17e3c829fdd156532b022fb5751b6276ca01baf55a7325cc450"
+        },
+        {
+          "file": "Liminal-Suite-v2.0.3.sha256",
+          "size": 91,
+          "sha256": "59bb68f3dcf9a2f217a55a595efbf8bc283f39682447768e175302cac011bf9f"
+        },
+        {
+          "file": "Liminal-Suite-v2.0.3-release.json",
+          "size": 1082,
+          "sha256": "93fae789d31e62fc18fd10fa13e24e66ec622e2c26d88a43e7310955019bcba5"
+        }
+      ],
+      "verification": {
+        "sourceReview": "DeepSeek Flash and GPT-6.2 Sol cleared the exact release head",
+        "jvmDebug": 165,
+        "jvmRelease": 165,
+        "androidApi35HistoryChecks": 9,
+        "androidApi35SignedUpgrade": "2.0.2/code 52 to 2.0.3/code 53; same first install timestamp; launched",
+        "honorPhysicalTrial": "Deferred",
+        "batteryMeasurement": "Pending"
+      }
+    }
+  ]
+}
